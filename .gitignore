@@ -1,0 +1,30 @@
+# Gizli bilgiler
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+id_rsa*
+id_ed25519*
+.aws/
+kubeconfig
+*.kubeconfig
+
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+!*.tfvars.example
+*.tfplan
+
+# Yedekler ve loglar
+*.sql
+*.dump
+*.log
+
+# Sistem ve editör
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
